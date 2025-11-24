@@ -1,0 +1,339 @@
+.home {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  padding-top: 120px; /* Espace pour le header fixe */
+}
+
+.slideshow {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: slideshow 9s infinite;
+}
+
+.slide1 {
+  animation-delay: 0s;
+}
+
+.slide2 {
+  animation-delay: 3s;
+}
+
+.slide3 {
+  animation-delay: 6s;
+}
+
+@keyframes slideshow {
+  0% {
+    transform: translateX(100%);
+  }
+  33% {
+    transform: translateX(0);
+  }
+  66% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.overlay h2 {
+  font-size: 1.5em;
+  margin: 0;
+}
+
+.sections-slideshow {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  background: white;
+}
+
+.slide-section {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  opacity: 0;
+  animation: sections-slideshow 12s infinite;
+}
+
+.slide-section h2 {
+  color: #CC5500;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+.slide-section p {
+  font-size: 18px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.slide1 {
+  animation-delay: 0s;
+}
+
+.slide2 {
+  animation-delay: 4s;
+}
+
+.slide3 {
+  animation-delay: 8s;
+}
+
+@keyframes sections-slideshow {
+  0%, 33% {
+    opacity: 1;
+  }
+  33.01%, 100% {
+    opacity: 0;
+  }
+}
+
+.community-section {
+  padding: 40px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.community-section h2 {
+  color: #CC5500;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+}
+
+.community-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.statistiques {
+  background-color: #f9f9f9;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.statistiques h3, .temoignages h3, .valeurs h3, .discussions h3 {
+  color: #333;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+.chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 250px;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.temoignages-slider {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.temoignage-slide {
+  position: absolute;
+  width: 100%;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: left;
+  opacity: 0;
+  transform: translateX(100%);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.temoignage-slide.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.temoignage-slide p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.temoignage-slide cite {
+  font-weight: bold;
+  color: #CC5500;
+}
+
+.temoignages {
+  background: #f8fafc;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(40, 130, 200, 0.10);
+  width: 100%;
+  max-width: 500px;
+  margin: 32px auto;
+  padding: 32px 24px;
+}
+
+.temoignages h3 {
+  color: #CC5500;
+  margin-top: 0;
+  margin-bottom: 22px;
+  font-size: 1.5em;
+  letter-spacing: 1px;
+}
+
+.temoignages form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.temoignages textarea {
+  resize: vertical;
+  min-height: 60px;
+  font-size: 1.1em;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1.5px solid #abd3ee;
+  background: #fff;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.temoignages textarea:focus {
+  border-color: #2573b7;
+}
+
+.temoignages button[type="submit"] {
+  background: linear-gradient(90deg, #2997d8 60%, #4abefd 100%);
+  color: #CC5500;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 0;
+  font-size: 1em;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(20,110,180,0.08);
+  transition: background .2s;
+}
+
+.temoignages button[type="submit"]:hover {
+  background: linear-gradient(90deg, #2573b7 60%, #37a6e5 100%);
+}
+
+
+.valeurs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.valeur-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.valeur-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.valeur-box svg {
+  margin-bottom: 15px;
+}
+
+.valeur-box h4 {
+  color: orange;
+  margin-bottom: 10px;
+}
+
+.discussions form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.discussions input, .discussions textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.discussions button {
+  padding: 10px;
+  background: #CC5500;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.discussions button:hover {
+  background: #AA4400;
+}
+
+.discussions div > div {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.discussions h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.discussions p {
+  margin: 0 0 10px 0;
+}
+
+.discussions small {
+  color: #666;
+  font-size: 0.9em;
+}
